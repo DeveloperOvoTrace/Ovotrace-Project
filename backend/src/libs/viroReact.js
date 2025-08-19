@@ -1,0 +1,1 @@
+// Aqui se puede incluir cualquier configuración o inicialización específica de ViroReact si es necesario
